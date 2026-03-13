@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "query": "ICML 2025 2024 OpenReview example reviews site:openreview.net accepted rejected papers forum",
+  "model": "openrouter/perplexity/sonar-pro",
+  "answer": "**ICML 2025 submissions are managed on OpenReview at https://openreview.net/group?id=ICML.cc/2025/Conference, with the site open since January 9, 2025, abstract deadline January 23, 2025 AoE, and full paper deadline January 30, 2025 AoE.** As of March 13, 2026, the conference (held July 13\u201319, 2025, in Vancouver) has concluded, but the search results do not indicate public release of accept/reject decisions, example reviews, or detailed forums for accepted/rejected papers[1][5].\n\n### Key Details from Available Information\n- **Submission Process**: Double-blind reviews via OpenReview; papers are 8 pages main content (unlimited references/appendices). Topics include general ML, deep learning, theory, systems, optimization, and applications[1].\n- **Current Status on OpenReview**: Lists submissions (e.g., \"LLM Data Selection...\" by Yang Yu et al., \"EffiCoder...\" by Dong HUANG et al.) but no visible decisions, ratings, reviews, or forum discussions in results. Reviewers cannot use generative AI[3][4].\n- **No 2024 Data Here**: Results focus on ICML 2025; no direct ICML 2024 OpenReview links or examples provided[1][5].\n\n### Examples and Visibility Limitations\nNo example reviews, accepted/rejected paper lists, or public forums appear in results, likely due to ICML's process: reviews may remain private or released post-decision (unlike fully open venues like ICLR)[2]. For past years:\n- Check ICML 2024 OpenReview directly (e.g., search \"ICML.cc/2024/Conference\" on OpenReview.net) for potential examples, as some ML conferences release reviews after decisions[2].\n- Position papers use a separate track[7]; workshops/proposals are distinct[6][8].\n\nIf decisions are public post-conference, browse the forum at https://openreview.net/group?id=ICML.cc/2025/Conference for updates, as results show only submission listings[4][5]. For ICLR 2025 (ongoing), see https://openreview.net/group?id=ICLR.cc/2025/Conference[9].",
+  "usage": {
+    "prompt_tokens": 22,
+    "completion_tokens": 488,
+    "total_tokens": 510
+  }
+}
